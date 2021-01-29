@@ -1,0 +1,1 @@
+> Dark faeries are meant to be more of a behind-the-scenes evil, not so much going out and slaughtering everyone, but seeing the world poorly enough to piss everyone else off. both are bound to their respective good/evil biome.
