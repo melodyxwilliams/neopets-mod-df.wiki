@@ -1,0 +1,1 @@
+> They're basically pirates, they use their own currency of Dubloons. They'll be in saltwater wetlands. 
