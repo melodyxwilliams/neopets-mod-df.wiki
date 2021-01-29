@@ -1,0 +1,1 @@
+> Big caveman-dinosaur fuckers. They get the badlands, rocky deserts and dry broadleaf jungles. They'll be annoying, but there will only be a handful of them on the map.
