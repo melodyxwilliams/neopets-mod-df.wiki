@@ -1,0 +1,1 @@
+> Here's where I really took some creative liberties. The actual Lost Desert in Neopia has two main kingdoms, Sakhmet and Qasala. At one point I planned to model them both individually, but I decided to step back because the lore does mention "other city-states" in the lost desert. So in this case, you get your own various little lost desert civs!
