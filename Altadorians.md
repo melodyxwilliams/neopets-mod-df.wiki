@@ -1,0 +1,1 @@
+> I decided to resurrect Altador, and interpreted them as the badass roman-like warriors they are, with high values and honor and all that jazz. 
