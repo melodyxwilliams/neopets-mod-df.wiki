@@ -1,0 +1,2 @@
+> so fyoran faeries are crazy, protect-the-animals, nutheads. They are really heavily emphasized on the "good" ethics, where as dark faeries don't care so much.
+> both are bound to their respective good/evil biome.
