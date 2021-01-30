@@ -9,6 +9,27 @@ Please note that these sheets are design documents and may not accurately repres
 ## lands biomes and civs
 Contains data that crosses the three topics with each other. Lands are broken down into some suitable biomes, civs are made from the lands, the resulting civs cross with the biomes. "Lands" refers to the actual lands of Neopia, and isn't all-encompassing. Meanwhile "Civs" are the actual entities that are making it into the mod. The stuff on biomes was just to help interpret Neopian lore with the mechanics of DF. 
 
+### lands*biomes
+Breaks Neopian lands into relevant biomes. 
+
+### lands*civs
+Where lands are interpreted as entities.
+
+### civ ethics
+Another sheet that will be used to generate raws from a CSV file, this time for ethics. 
+
+### values
+will do something similar to what I did with the ethics.
+
+### entity pop stats
+This was where I decided how some of the entities are going to work. You can see that some civilizations will have many more sites, and the amount of pop per site varies between civs. I needed to get this out of the way early to frame an outline for how the civs will behave.
+
+
+
+***
+
+
+
 ## generic-species Info Charts
 This was my original spreadsheet, first used to devise sizes. Now it has many sheets each containing lots of information. All information is relative to the "base," "generic," and, "wild" (used interchangeably) form of each Neopet. That is, the data here is going to reflect what all variants will start from, but is only specific to the creatures in "creature_neopet_generic.txt"
 ### Sizes
