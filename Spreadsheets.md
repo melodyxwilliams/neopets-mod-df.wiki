@@ -13,7 +13,7 @@ Contains data that crosses the three topics with each other. Lands are broken do
 Breaks Neopian lands into relevant biomes. 
 
 ### lands*civs
-Where lands are interpreted as entities.
+Where lands are interpreted as entities. We can infer where the civs will be based on their associated lands' entries in "lands*biomes", hence why there is no "civs*biomes", because it's already implied. A "civs*biomes" sheet may come later, but it doesn't feel necessary at this time.
 
 ### civ ethics
 Another sheet that will be used to generate raws from a CSV file, this time for ethics. 
