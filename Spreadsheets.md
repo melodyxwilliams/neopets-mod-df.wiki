@@ -1,0 +1,21 @@
+Spreadsheets are crucial to the design of this mod. Currently there are two in use:
+* lands biomes and civs
+* generic-species Info Charts
+
+Please note that these sheets are design documents and may not accurately represent the current state of the raws. 
+
+***
+
+## lands biomes and civs
+Contains data that crosses the three topics with each other. Lands are broken down into some suitable biomes, civs are made from the lands, the resulting civs cross with the biomes. "Lands" refers to the actual lands of Neopia, and isn't all-encompassing. Meanwhile "Civs" are the actual entities that are making it into the mod. The stuff on biomes was just to help interpret Neopian lore with the mechanics of DF. 
+
+## generic-species Info Charts
+This was my original spreadsheet, first used to devise sizes. Now it has many sheets each containing lots of information. All information is relative to the "base," "generic," and, "wild" (used interchangeably) form of each Neopet. That is, the data here is going to reflect what all variants will start from, but is only specific to the creatures in "creature_neopet_generic.txt"
+### Sizes
+I took the average height for Neopets and cubed it for the max size. Then I halved and quartered it for baby/child sizes. 
+### Biomes
+An early take on what Neopets should appear where. _Does not take into account civ biomes._
+### Gaits
+Extracted gait information, sheet made after-the-fact, intended to be used when testing creature gaits.
+### Physical Attributes, Mental Attributes and Personality Facets
+Design document for attributes and personality facets (propensities). In order to sort these I've devised a basic system, explained in the "personalities.txt" file. In short though, L and R refers to where we're moving the median of the bell curve, and the number of letters determines how far in that direction. These are not multipliers, as in LL is **NOT** twice as far left. It simply means another arbitrary unit left. 
