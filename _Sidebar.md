@@ -1,0 +1,3 @@
+### **CATEGORIES**
+* [Species](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Neopet-Species-(base-variant))
+* [Entities](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Entities)
