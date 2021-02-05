@@ -22,7 +22,7 @@ It's very implied that Neopets all live in an animal-kingdom sort of world. You 
 ***
 
 # All Entities
-* [Central Neopians](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Central-Neopians)
+* [Neopians (Neopia Central)](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Neopians-(Neopia-Central))
 * [Altadorians](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Altadorians)
 * [Darigan Forces](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Darigan-Forces)
 * [Fyoran Faeries](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Fyoran-Faeries)
