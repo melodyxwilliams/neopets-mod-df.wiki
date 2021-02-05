@@ -1,0 +1,3 @@
+> Reflects neopia central, brightvale, meridell, roo island and kiko lake. generic, happy-go-lucky, everywhere.
+
+These are named after Neopia Central. I'm not particular to the word "central" however, so for convenience sake I might shorten their adjective to just "Neopian." This is misleading however because it gives the impression they're from Neopia- all Neopets are from Neopia, not just ones from Neopia Central. Since this is literally supposed to be just a basic, generic civ, I'm fine with it. But do note they're obviously not the only "Neopians," they're just the generic ones.

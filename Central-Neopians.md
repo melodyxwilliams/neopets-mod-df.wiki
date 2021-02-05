@@ -1,1 +1,0 @@
-> Reflects central Neopia, brightvale, meridell, roo island and kiko lake. generic, happy-go-lucky, everywhere.
