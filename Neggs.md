@@ -11,4 +11,9 @@ Here in this world I'll be adding them as I go. I don't want to make a big sprea
 ## The [Negg](https://items.jellyneo.net/item/2/)
 > A Negg is a Neopian delicacy.
 
-Your basic, everyday Negg. All civilizations have access to it. It grows **only outside** in **any land** biome during **all seasons**. It has a value of **1**.
+Your basic, everyday vegetable. It's cheap, but it's everywhere. Can be used to make cheap wine, and its vines can make cheap flour.
+
+## [Crystal Negg](https://items.jellyneo.net/item/10805/)
+> A magical negg that can only be found at the Neopian Neggery. This Negg will give your pet back eight hit points!
+
+A type of Negg that can be found underground. Its vines can be turned into paper.
