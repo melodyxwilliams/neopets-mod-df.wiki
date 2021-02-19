@@ -1,6 +1,8 @@
+**These are going away. I'm pretty over using google's services. These will be stored as local files from now on.**
+
 Spreadsheets are crucial to the design of this mod. Currently there are two in use:
-* [lands biomes and civs](https://docs.google.com/spreadsheets/d/1F9LO6NXXRO-B2hHkrDdEhLFYXGnLGLg5XBctHLKTv6A/edit?usp=sharing)
-* [generic-species Info Charts](https://docs.google.com/spreadsheets/d/1X18dRUgrgwkKD9_zs0XEWD1paSFxZ4SvYER3N1rw7xs/edit?usp=sharing)
+* lands biomes and civs
+* generic-species Info Charts
 
 Please note that these sheets are design documents and may not accurately represent the current state of the raws. 
 
