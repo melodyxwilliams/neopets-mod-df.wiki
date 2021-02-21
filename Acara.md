@@ -5,14 +5,14 @@
 > An amphibious Neopet with thick fur and horn-like protrusions enabling them to hear underwater. They have a knack for treasure-hunting.
 * acara/acaras/acara
 * 'a'
-* Amphibious + Underswim + Swims Innate
+* Amphibious + Underswim + **Swims Innate**
 * **Curious Beast: Item**
 * Lifespan 80-100; baby: 2; child: 10;
 * Diurnal
 
-# Body Notes
+# Body
 * Quadruped with all limbs as graspers (no neck)
-* Two "horn-like protrusions" with hearing ability
+* Two "horn-like ears" 
 
 # Biomes
 * Any Ocean
@@ -28,8 +28,39 @@
 * Punch
 
 # Gaits
+* Walking (Quadruped): 30kph
+* Swimming: 48kph
+* Climbing: 12kph
+* Crawling: 12kph
 
-# Sounds
-# Attribute Ranges / Personality
 # Spheres
+* Water, Rain
+
 # Skills
+### Learns 115% faster and decays slower:
+* Blowgun
+* Throw
+* Dodging
+* Situational Awareness
+* Weaving
+* Brewing
+* Alchemy
+* Sneak
+* Crutch Walk
+* Reading
+* Teaching
+* Climbing
+* Riding
+* Concentration
+* Fluid Engineer
+* Fish
+* Console
+* Pacify
+
+### Natural Skills:
+* Concentration: 2
+* Fluid Engineer: 2
+* Fish: 2
+* Console: 3
+* Pacify: 3
+* Teaching: 3
