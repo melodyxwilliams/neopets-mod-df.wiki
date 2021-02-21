@@ -11,5 +11,5 @@ Keeping track
 * [Bottled Fire Faeries](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Bottled-Fire-Faeries)
   * Ore veins underground
 
-## Kitchen
+## [Kitchen](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Food)
 * See dedicated page
