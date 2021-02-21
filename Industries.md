@@ -13,3 +13,9 @@ Keeping track
 
 ## [Kitchen](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Food)
 * See dedicated page
+
+## Crafts - Toys
+* Plushies
+* Usuki Dolls
+* Keyrings
+* Faerie Dolls
