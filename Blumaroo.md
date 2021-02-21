@@ -1,4 +1,4 @@
-![](https://bookofages.jellyneo.net/assets/imgs/species/pages/blumaroo_old.gif)
+![old art, courtesy of jellyneo](https://bookofages.jellyneo.net/assets/imgs/species/pages/blumaroo_old.gif)
 
 ***
 
