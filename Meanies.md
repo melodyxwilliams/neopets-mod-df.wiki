@@ -10,3 +10,4 @@ This is a placeholder to list other creatures that players will face in the worl
 ## MEGABEASTs:
 * Snowager
 * Pant Devil
+* Turmaculus [(see JN)](https://bookofages.jellyneo.net/characters/76/)
