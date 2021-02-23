@@ -53,3 +53,7 @@
 * [Xweetok](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Xweetok)
 * [Yurble](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Yurble)
 * [Zafara](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Zafara)
+
+
+***
+At the moment these Neopets do not spawn as wild creatures, but rather are playable castes through entities such as the Neopians. These pages serve as a reference for some of the differences between species. The stats aren't permanent but they're a starting point. Feel free to suggest any changes.
