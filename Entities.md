@@ -15,8 +15,7 @@
 * [Fyoran Faeries](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Fyoran-Faeries)
 * [Dark Faeries](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Dark-Faeries)
 * [Dr. Sloth's Minions](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Dr.-Sloth's-Minions)
-  * These will be grundo hoards of some sort. I'm thinking grundos with a bunch of "mutated" forms. 
-  * They could also use [Dr. Sloth Clone](http://battlepedia.jellyneo.net/index.php?go=showchallenger&id=14) as a 'leader' caste.
+
 ***
 
 # Neopian Society
