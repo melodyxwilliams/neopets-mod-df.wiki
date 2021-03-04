@@ -1,4 +1,4 @@
-![from jellyneo](https://bookofages.jellyneo.net/assets/imgs/species/pages/bori_old.gif)
+-
 
 ***
 
