@@ -1,4 +1,4 @@
-![](https://bookofages.jellyneo.net/assets/imgs/species/pages/bruce_facts.png)
+-
 
 ***
 
