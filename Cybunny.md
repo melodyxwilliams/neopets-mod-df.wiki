@@ -1,5 +1,4 @@
-![](https://bookofages.jellyneo.net/assets/imgs/species/lg_cybunny.png)
-
+-
 ***
 
 # Basic Info
