@@ -10,7 +10,7 @@
 * 2partbody, head, fish stuff
 # Attacks
 * Bite
-* Slap
+* Slap (using tail)
 * Punch
 # Gaits
 * Swim 40kph
