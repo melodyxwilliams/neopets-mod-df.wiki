@@ -1,4 +1,4 @@
-![](https://bookofages.jellyneo.net/assets/imgs/species/pages/aisha_facts.png)
+-
 
 ***
 
