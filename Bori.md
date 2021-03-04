@@ -13,7 +13,8 @@
 
 # Body
 * Quadruped all grasp
-* todo: hard spine on their back
+* They have a layer of bone on top of their upper and lower body.
+  * I'm not sure how this will behave. Ideally it should be on the 'back' of their body. "Behind" isn't a valid argument for the token however.
 * Toes are called 'claws' and have a claw tissue layer in front
   * the claws have claws...?
 
