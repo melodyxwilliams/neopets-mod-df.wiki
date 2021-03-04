@@ -6,14 +6,11 @@ Here in this world I'll be adding them as I go. I don't want to make a big sprea
 ***
 
 
-# All Neggs
-
-## The [Negg](https://items.jellyneo.net/item/2/)
-> A Negg is a Neopian delicacy.
-
-Your basic, everyday vegetable. It's cheap, but it's everywhere. Can be used to make cheap wine, and its vines can make cheap flour.
-
-## [Crystal Negg](https://items.jellyneo.net/item/10805/)
-> A magical negg that can only be found at the Neopian Neggery. This Negg will give your pet back eight hit points!
-
-A type of Negg that can be found underground. Its vines can be turned into paper.
+## Basic Neggs
+* Come in blue, red, purple, pink, green, orange, yellow, rainbow
+* Picked Tile ○ 
+* Shrub Tile :
+* Base material value: 2
+* Can make dye, value: 5
+* Can make jam, value: 5
+* Can make wine, value: 3
