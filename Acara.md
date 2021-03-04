@@ -1,4 +1,4 @@
-![image from Jellyneo](https://bookofages.jellyneo.net/assets/imgs/species/pages/acara_facts.png)
+-
 ***
 
 # Basic Info
