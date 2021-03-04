@@ -1,4 +1,4 @@
-![](https://bookofages.jellyneo.net/assets/imgs/species/lg_kiko.png)
+-
 
 ***
 
