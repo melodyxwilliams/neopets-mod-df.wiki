@@ -3,7 +3,7 @@
 ***
 
 # Basic Info
-> A weasel-like Neopet that enjoy grooming and socializing.
+> A weasel-like Neopet that enjoys grooming and socializing.
 * kyrii/kyriis/kyrii
 * 'k'
 # Body
