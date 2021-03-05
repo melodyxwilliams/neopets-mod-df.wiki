@@ -4,6 +4,14 @@ Keeping track
 ## Farming
 * [Neggs](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Neggs)
   * Food, alcohol, dyes, extracts.
+* [Loveberry](https://items.jellyneo.net/item/4243/)
+  * Value: 2
+  * Jam Value: 5
+  * Wine Value: 3
+* [Tchea Fruit](https://items.jellyneo.net/item/653/)
+  * Value: 3
+  * Jam Value: 5
+  * Wine Value: 3
 
 ## Metals
 
