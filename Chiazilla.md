@@ -8,6 +8,8 @@
 * 'C'
 * Semi-megabeast
 * Active during evening
+* Builds Lairs
+* Has a habit of collecting wealth
 # Attack Trigger
 * Pop: 50
 * Exported Wealth: 5000
