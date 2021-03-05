@@ -3,19 +3,23 @@ Keeping track
 
 ## Farming
 * [Neggs](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Neggs)
-  * Flour, thread, paper, food, alcohol.
+  * Food, alcohol, dyes, extracts.
 
 ## Metals
 
 ## Fuel
 * [Bottled Fire Faeries](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Bottled-Fire-Faeries)
-  * Ore veins underground
+  * Fuel found as ore veins underground
 
 ## [Kitchen](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Food)
-* See dedicated page
+* Lots of food types, see dedicated page
 
 ## Crafts - Toys
 * Plushies
 * Usuki Dolls
 * Keyrings
 * Faerie Dolls
+
+## Dyes
+* Neggs can be made into dyes
+* Rainbow color
