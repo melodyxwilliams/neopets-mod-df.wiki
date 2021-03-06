@@ -54,7 +54,6 @@
 * [Yurble](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Yurble)
 * [Zafara](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Zafara)
 
-***
 # See Also
 * [Faeries](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Faeries)
 
