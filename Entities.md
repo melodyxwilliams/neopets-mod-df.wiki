@@ -10,6 +10,7 @@
 * [Tyrannians](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Tyrannians)
 * [Krawk Islanders](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Krawk-Islanders)
 * [Mystery Island Tribes](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Mystery-Island-Tribes)
+* [Maraquans](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Maraquans)
 
 # Other Entities
 * [Fyoran Faeries](https://github.com/melodyxwilliams/neopets-mod-df/wiki/Fyoran-Faeries)
